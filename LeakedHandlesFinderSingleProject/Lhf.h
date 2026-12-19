@@ -72,17 +72,17 @@ typedef struct _LHF_HANDLE_DESCRIPTION_LIST
 
 } LHF_HANDLE_DESCRIPTION_LIST, * LHF_PHANDLE_DESCRIPTION_LIST;
 
-typedef struct _CONF
-{
+typedef struct _CONF {
+    TCHAR* OutputFile;
+    TCHAR* SuspendType;
+    TCHAR* ExploitCommand;
     BOOL AutoPwn;
+    BOOL HideUnnamedHandles;
     BOOL ResearchMode;
     BOOL SingleLine;
-    LPTSTR OutputFile;
-    LPTSTR SuspendType;
-    LPTSTR ExploitCommand;
-    BOOL HideUnnamedHandles;
-
-} CONFIG;
+    BOOL HiddenExecution;     // ADD THIS
+    BOOL UsePowerShell;       // ADD THIS
+} CONF, *PCONF;
 
 
 struct GetObjectNameThreadStructParams
